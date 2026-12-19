@@ -1,0 +1,6 @@
+streamlit==1.68.0
+streamlit-drawable-canvas==0.13.0
+pillow==13.0.0
+ultralytics==8.4.249
+torch==2.14.1
+torchvision==0.29.1

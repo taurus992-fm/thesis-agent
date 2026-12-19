@@ -1,0 +1,12 @@
+.env
+node_modules
+dist
+__pycache__
+yolo-lesson/*
+!yolo-lesson/label_app.py
+!yolo-lesson/train_prepare.py
+!yolo-lesson/requirements.txt
+!yolo-lesson/airflow_home/
+yolo-lesson/airflow_home/*
+!yolo-lesson/airflow_home/dags/
+secret.txt
